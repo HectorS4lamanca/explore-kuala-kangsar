@@ -1,0 +1,510 @@
+/* ==========================================================
+   Explore Kuala Kangsar - custom CSS
+   STTGK3013 Assignment 1
+   This file only holds MY OWN styles. The Ionic library is
+   kept separately in vendor/ionic/ and is not edited.
+
+   HCI rules used in this file:
+   - Spacing on an 8px grid (8, 16, 24, 32).
+   - Body text 16px with 1.6 line height.
+   - Text colours meet WCAG AA contrast (4.5:1 or more).
+   - Touch targets at least 48px high.
+   - Gold is decoration only; small gold text uses #8a5a00.
+   - Current tab shown by colour + icon + bold label together.
+   ========================================================== */
+
+/* ---------- 1. Ionic theme colours (Ionic CSS variables) ---------- */
+/* Primary = royal navy, used by toolbars, buttons and icons */
+:root {
+  --ion-color-primary: #1b2a41;
+  --ion-color-primary-rgb: 27, 42, 65;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #182539;
+  --ion-color-primary-tint: #323f54;
+
+  /* Secondary = heritage gold, used for highlights */
+  --ion-color-secondary: #c9962b;
+  --ion-color-secondary-rgb: 201, 150, 43;
+  --ion-color-secondary-contrast: #1b2a41;
+  --ion-color-secondary-contrast-rgb: 27, 42, 65;
+  --ion-color-secondary-shade: #b18426;
+  --ion-color-secondary-tint: #cea140;
+
+  --ion-font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Elegant header: navy gradient with a thin gold line */
+ion-header ion-toolbar {
+  --background: linear-gradient(135deg, #16233a 0%, #1b2a41 45%, #2a4a78 100%);
+  --color: #ffffff;
+  --border-width: 0 0 2px 0;
+  --border-color: #c9962b;
+  --min-height: 60px;
+}
+
+ion-header ion-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+  font-weight: normal;
+  letter-spacing: 1px;
+}
+
+/* Soft grey page background so white cards stand out */
+ion-content {
+  --background: #f3f4f6;
+}
+
+/* ---------- 2. Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #3e4c59;
+}
+
+img {
+  max-width: 100%;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* ---------- 3. Typography (enhancement: headings) ---------- */
+.kicker {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #8a5a00;
+  margin: 8px 0 4px;
+}
+
+.page-title {
+  font-size: 1.6rem;
+  line-height: 1.25;
+  color: #1b2a41;
+  margin: 0 0 8px;
+}
+
+.page-lead {
+  color: #3e4c59;
+  margin: 0 0 24px;
+}
+
+.section-title {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #1b2a41;
+  margin: 32px 0 12px;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 3px;
+  margin-top: 6px;
+  border-radius: 2px;
+  background-color: #c9962b;
+}
+
+/* ---------- 4. Home welcome card (enhancement: content background) ---------- */
+/* Local script font for the decorative "Selamat Datang" (OFL licence,
+   bundled in fonts/ so it works offline) */
+@font-face {
+  font-family: "Great Vibes";
+  src: url("../fonts/great-vibes/great-vibes-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.hero {
+  background: linear-gradient(180deg, #1b2a41 0%, #24406b 100%);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(27, 42, 65, 0.28);
+}
+
+/* Photo fades softly into the navy panel */
+.hero-photo {
+  position: relative;
+}
+
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 70px;
+  background: linear-gradient(180deg, rgba(27, 42, 65, 0) 0%, #1b2a41 100%);
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.hero-text {
+  text-align: center;
+  padding: 0 24px 28px;
+}
+
+/* Gold metallic script, inspired by premium dessert branding */
+.hero-script {
+  font-family: "Great Vibes", "Brush Script MT", cursive;
+  font-size: 2.8rem;
+  line-height: 1.3;
+  white-space: nowrap;
+  padding: 0 8px;
+  margin: 0;
+  color: #e7c25c;
+  background: linear-gradient(180deg, #f8e4a3 0%, #e2b64e 55%, #c9962b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-name {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  font-weight: normal;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0;
+}
+
+.hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 12px 0 10px;
+  color: #e2b64e;
+  font-size: 0.7rem;
+}
+
+.hero-divider .line {
+  display: block;
+  width: 48px;
+  height: 1px;
+  background-color: #c9962b;
+}
+
+.hero-tag {
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #f0c869;
+  margin: 0 0 12px;
+}
+
+.hero-desc {
+  color: #d9dee5;
+  margin: 0;
+}
+
+/* ---------- 5. Cards (enhancement: card spacing) ---------- */
+.place-card {
+  margin: 0 0 16px;
+  border-radius: 20px;
+  box-shadow: 0 2px 12px rgba(27, 42, 65, 0.08);
+  --background: #ffffff;
+}
+
+.place-card ion-card-subtitle {
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #8a5a00;
+}
+
+.place-card ion-card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1b2a41;
+}
+
+.place-card ion-card-content {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #3e4c59;
+}
+
+/* ---------- 6. Images (enhancement: image sizing) ---------- */
+.card-image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* ---------- 7. Lists with icons ---------- */
+.info-list {
+  margin: 0;
+  padding: 4px 0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(27, 42, 65, 0.08);
+}
+
+.info-list ion-item {
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  --min-height: 64px;
+}
+
+.info-list h3 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #1b2a41;
+  margin: 0 0 2px;
+}
+
+.info-list p {
+  font-size: 0.9rem;
+  color: #616e7c;
+}
+
+/* Round tinted badge behind each list icon */
+.icon-badge {
+  font-size: 22px;
+  padding: 9px;
+  border-radius: 12px;
+  background-color: #eef1f6;
+  color: #1b2a41;
+  margin-right: 14px;
+}
+
+.icon-badge.gold {
+  background-color: #fbf3e2;
+  color: #8a5a00;
+}
+
+/* ---------- 8. Compact tables (enhancement: table appearance) ---------- */
+/* Two columns only, so the table fits a phone screen without swiping */
+.table-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  overflow-x: auto;
+  box-shadow: 0 2px 12px rgba(27, 42, 65, 0.08);
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.info-table caption {
+  text-align: left;
+  font-size: 0.85rem;
+  color: #616e7c;
+  padding: 14px 16px 10px;
+}
+
+.info-table thead th {
+  background-color: #f3f4f6;
+  color: #1b2a41;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 10px 16px;
+}
+
+.info-table tbody th,
+.info-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 14px 16px;
+  border-top: 1px solid #e9ecf0;
+}
+
+.info-table tbody th {
+  width: 45%;
+  color: #1b2a41;
+}
+
+.info-table td {
+  color: #3e4c59;
+}
+
+/* Small grey second line inside a cell */
+.cell-sub {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: normal;
+  color: #616e7c;
+  margin-top: 2px;
+}
+
+/* ---------- 9. Video ---------- */
+.video-frame {
+  display: block;
+  width: 100%;
+  height: 200px;
+  border: 0;
+  border-radius: 20px;
+  background-color: #1b2a41;
+}
+
+/* ---------- 10. Notes and tips ---------- */
+.source-note {
+  font-size: 0.85rem;
+  color: #616e7c;
+  margin: 8px 0 0;
+}
+
+.tip-box {
+  display: flex;
+  gap: 12px;
+  background-color: #fbf3e2;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 16px 0 0;
+}
+
+.tip-box ion-icon {
+  flex-shrink: 0;
+  font-size: 24px;
+  color: #8a5a00;
+}
+
+.tip-box p {
+  margin: 0;
+  color: #3e4c59;
+}
+
+/* ---------- 11. Buttons ---------- */
+.cta {
+  height: 52px;
+  margin: 8px 0;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: none;
+  letter-spacing: 0;
+  --border-radius: 14px;
+  --box-shadow: none;
+}
+
+.next-step {
+  margin-top: 32px;
+}
+
+/* Back button: soft translucent pill */
+.back-btn {
+  height: 40px;
+  font-size: 0.95rem;
+  text-transform: none;
+  letter-spacing: 0;
+  --background: rgba(255, 255, 255, 0.12);
+  --border-radius: 20px;
+  --padding-start: 10px;
+  --padding-end: 14px;
+}
+
+/* ---------- 12. Bottom tab bar ---------- */
+ion-tab-bar {
+  --background: #ffffff;
+  --border: 1px solid #e9ecf0;
+  --color: #616e7c;
+  --color-selected: #1b2a41;
+  height: 64px;
+}
+
+ion-tab-button {
+  font-size: 0.75rem;
+}
+
+/* Current page: darker label, bold text and a gold pill behind the icon */
+ion-tab-button.current {
+  --color: #1b2a41;
+  font-weight: bold;
+}
+
+ion-tab-button.current ion-icon {
+  background: linear-gradient(135deg, #1b2a41 0%, #2f5d9a 100%);
+  color: #ffffff;
+  box-shadow: 0 3px 8px rgba(27, 42, 65, 0.25);
+  border-radius: 16px;
+  padding: 2px 18px;
+}
+
+/* ---------- 13. Form ---------- */
+.form-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 20px 16px 4px;
+  box-shadow: 0 2px 12px rgba(27, 42, 65, 0.08);
+}
+
+.field {
+  margin-bottom: 20px;
+  --border-radius: 12px;
+}
+
+.step-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: #1b2a41;
+  margin: 32px 0 12px;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #1b2a41;
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+.required-note {
+  font-size: 0.9rem;
+  color: #616e7c;
+  margin: -4px 0 12px;
+}
+
+.form-buttons {
+  margin-top: 32px;
+}
+
+.form-buttons .secondary {
+  margin-top: 16px;
+}
+
+/* ---------- 14. Thank-you screen ---------- */
+.thanks-box {
+  text-align: center;
+  padding: 48px 16px 24px;
+}
+
+.thanks-box ion-icon {
+  font-size: 88px;
+  color: #1e7b34;
+}
+
+.thanks-box h1 {
+  font-size: 1.6rem;
+  color: #1b2a41;
+  margin: 8px 0 8px;
+}

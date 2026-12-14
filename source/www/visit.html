@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Plan Your Visit - Explore Kuala Kangsar</title>
+
+  <!-- Ionic library loaded LOCALLY (no CDN) -->
+  <link rel="stylesheet" href="vendor/ionic/css/ionic.bundle.css">
+  <script type="module" src="vendor/ionic/dist/ionic/ionic.esm.js"></script>
+
+  <!-- My own CSS (kept separate from the Ionic library) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <ion-app>
+
+    <!-- HEADER -->
+    <ion-header>
+      <ion-toolbar>
+        <ion-buttons slot="start">
+          <ion-button class="back-btn" href="index.html">
+            <ion-icon slot="start" name="chevron-back"></ion-icon>
+            Home
+          </ion-button>
+        </ion-buttons>
+        <ion-title>Plan Your Visit</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <!-- CONTENT -->
+    <ion-content class="ion-padding">
+      <div class="page">
+        <span class="kicker">Plan Your Visit</span>
+        <h1 class="page-title">Before you go</h1>
+        <p class="page-lead">How to get there, a short video tour and useful links for your trip.</p>
+
+        <h2 class="section-title">Watch a video tour</h2>
+        <iframe class="video-frame"
+                src="https://www.youtube.com/embed/_stbw8f7M3E"
+                title="Things to Do in Kuala Kangsar, Malaysia (YouTube video)"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+        <p class="source-note">Video: "Things to Do in Kuala Kangsar Malaysia", YouTube. Needs an internet connection.</p>
+        <h2 class="section-title">Getting there</h2>
+        <ion-list class="info-list">
+          <ion-item>
+            <ion-icon class="icon-badge" slot="start" name="car-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>By car</h3>
+              <p>North-South Expressway (PLUS), exit at Kuala Kangsar. About 30 minutes from Ipoh.</p>
+            </ion-label>
+          </ion-item>
+          <ion-item>
+            <ion-icon class="icon-badge" slot="start" name="train-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>By train</h3>
+              <p>Kuala Kangsar has a KTM railway station on the west coast line.</p>
+            </ion-label>
+          </ion-item>
+          <ion-item lines="none">
+            <ion-icon class="icon-badge" slot="start" name="bus-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>By bus</h3>
+              <p>Express buses connect the town with Ipoh, Kuala Lumpur and northern states.</p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+        <h2 class="section-title">Visitor tips</h2>
+        <ion-card class="place-card">
+          <img class="card-image" src="images/perak-river.jpg"
+               alt="The wide Perak River flowing past Kuala Kangsar">
+          <ion-card-header>
+            <ion-card-subtitle>One-day plan</ion-card-subtitle>
+            <ion-card-title>Make the most of your day</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            Start early at Bukit Chandan to see Ubudiah Mosque and the palaces
+            in cooler morning light. Have laksa and cendol for lunch, then cross
+            the river to see labu sayong being made. End your day with a walk
+            along the Perak River.
+          </ion-card-content>
+        </ion-card>
+        <div class="tip-box">
+          <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+          <p><strong>Good to know:</strong> dress modestly when visiting the
+             mosque, carry water on hot afternoons, and check opening times
+             before visiting galleries.</p>
+        </div>
+        <h2 class="section-title">Useful links</h2>
+        <p class="source-note" style="margin: -4px 0 12px;">These open in your phone's browser.</p>
+        <ion-list class="info-list">
+          <ion-item href="https://www.malaysia.travel/explore/royal-town-kuala-kangsar" detail="true" target="_blank">
+            <ion-icon class="icon-badge" slot="start" name="globe-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Tourism Malaysia</h3>
+              <p>Royal Town Kuala Kangsar (official tourism page)</p>
+            </ion-label>
+          </ion-item>
+          <ion-item href="https://en.wikipedia.org/wiki/Kuala_Kangsar_(town)" detail="true" target="_blank">
+            <ion-icon class="icon-badge" slot="start" name="book-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Wikipedia</h3>
+              <p>Kuala Kangsar (town): history and background</p>
+            </ion-label>
+          </ion-item>
+          <ion-item lines="none" href="https://www.malaysia-traveller.com/kuala-kangsar-heritage-trail.html" detail="true" target="_blank">
+            <ion-icon class="icon-badge" slot="start" name="map-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Malaysia Traveller</h3>
+              <p>Kuala Kangsar Heritage Trail walking guide</p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+        <h2 class="section-title">Information sources</h2>
+        <ion-card class="place-card">
+          <ion-card-content>
+            Facts in this app were checked against: Tourism Malaysia;
+            Wikipedia, "Kuala Kangsar (town)"; Malaysia Traveller, "Kuala
+            Kangsar Heritage Trail"; The Star (2017), "Savouring Kuala
+            Kangsar's traditional kampung food"; The Star (2022), "Kuala
+            Kangsar laksa at its best". Images: placeholder images, to be
+            replaced with the developer's own photographs.
+          </ion-card-content>
+        </ion-card>
+        <ion-button class="cta next-step" expand="block" href="form.html">Next: Register Your Interest
+          <ion-icon slot="end" name="chevron-forward"></ion-icon>
+        </ion-button>
+      </div>
+    </ion-content>
+
+    <!-- BOTTOM TAB BAR (current page: icon + label + highlight) -->
+    <ion-footer>
+      <ion-tab-bar>
+        <ion-tab-button href="index.html">
+          <ion-icon name="home-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Home</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="places.html">
+          <ion-icon name="map-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Places</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="food.html">
+          <ion-icon name="restaurant-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Food</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="visit.html" class="current" aria-current="page">
+          <ion-icon name="compass-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Visit</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="form.html">
+          <ion-icon name="create-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Form</ion-label>
+        </ion-tab-button>
+      </ion-tab-bar>
+    </ion-footer>
+
+  </ion-app>
+</body>
+</html>

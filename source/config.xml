@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget id="com.sttgk3013.explorekualakangsar" version="1.0.0"
+        xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+  <name>Explore Kuala Kangsar</name>
+  <description>STTGK3013 Assignment 1 - Explore My Hometown (Kuala Kangsar, Perak). HTML, CSS and Ionic.</description>
+  <author>STTGK3013 Student</author>
+  <content src="index.html"/>
+
+  <!-- Local pages load inside the app; allow the embedded YouTube iframe -->
+  <access origin="*"/>
+  <allow-navigation href="https://www.youtube.com/*"/>
+  <allow-navigation href="https://*.youtube.com/*"/>
+  <allow-navigation href="https://*.ytimg.com/*"/>
+  <allow-navigation href="https://*.googlevideo.com/*"/>
+
+  <!-- External resource links open in the phone's browser -->
+  <allow-intent href="http://*/*"/>
+  <allow-intent href="https://*/*"/>
+
+  <preference name="Orientation" value="portrait"/>
+  <platform name="android">
+    <preference name="AndroidXEnabled" value="true"/>
+  </platform>
+</widget>

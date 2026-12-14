@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Home - Explore Kuala Kangsar</title>
+
+  <!-- Ionic library loaded LOCALLY (no CDN) -->
+  <link rel="stylesheet" href="vendor/ionic/css/ionic.bundle.css">
+  <script type="module" src="vendor/ionic/dist/ionic/ionic.esm.js"></script>
+
+  <!-- My own CSS (kept separate from the Ionic library) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <ion-app>
+
+    <!-- HEADER -->
+    <ion-header>
+      <ion-toolbar>
+        <ion-title>Explore Kuala Kangsar</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <!-- CONTENT -->
+    <ion-content class="ion-padding">
+      <div class="page">
+        <!-- Hero: photo fading into an elegant welcome panel -->
+        <div class="hero">
+          <div class="hero-photo">
+            <img class="hero-image" src="images/home-hero.jpg"
+                 alt="View of Kuala Kangsar town beside the Perak River">
+          </div>
+          <div class="hero-text">
+            <p class="hero-script" lang="ms">Selamat Datang</p>
+            <h1 class="hero-name">Kuala Kangsar</h1>
+            <div class="hero-divider" aria-hidden="true">
+              <span class="line"></span><span class="diamond">&#9670;</span><span class="line"></span>
+            </div>
+            <p class="hero-tag">Bandar Diraja &middot; Perak</p>
+            <p class="hero-desc">The royal town of Perak, where palaces, a famous
+               mosque and a historic school sit beside the Perak River.</p>
+          </div>
+        </div>
+
+        <h2 class="section-title">Start exploring</h2>
+        <ion-list class="info-list">
+          <ion-item href="places.html" detail="true">
+            <ion-icon class="icon-badge" slot="start" name="business-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Places to Explore</h3>
+              <p>Mosque, palaces, bridge and landmarks</p>
+            </ion-label>
+          </ion-item>
+          <ion-item href="food.html" detail="true">
+            <ion-icon class="icon-badge" slot="start" name="restaurant-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Food and Heritage</h3>
+              <p>Laksa Kuale, cendol and labu sayong</p>
+            </ion-label>
+          </ion-item>
+          <ion-item href="visit.html" detail="true">
+            <ion-icon class="icon-badge" slot="start" name="compass-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Plan Your Visit</h3>
+              <p>Video tour, transport and useful links</p>
+            </ion-label>
+          </ion-item>
+          <ion-item lines="none" href="form.html" detail="true">
+            <ion-icon class="icon-badge" slot="start" name="create-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Register Your Interest</h3>
+              <p>Tell us what you would like to see</p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+        <h2 class="section-title">About the town</h2>
+        <ion-card class="place-card">
+          <ion-card-header>
+            <ion-card-subtitle>Perak, Malaysia</ion-card-subtitle>
+            <ion-card-title>Where is it?</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            Kuala Kangsar is about 25 km northwest of Ipoh and roughly 235 km
+            from Kuala Lumpur. The town grew where the Kangsar River meets the
+            Perak River, which is how it got its name ("kuala" means river
+            mouth or confluence).
+          </ion-card-content>
+        </ion-card>
+        <ion-card class="place-card">
+          <ion-card-header>
+            <ion-card-subtitle>Bandar Diraja</ion-card-subtitle>
+            <ion-card-title>The Royal Town of Perak</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            Kuala Kangsar has been the royal seat of the Sultan of Perak since
+            the 18th century. Visitors come for royal architecture,
+            colonial-era history, the black clay pottery called labu sayong,
+            and the town's own style of laksa.
+          </ion-card-content>
+        </ion-card>
+        <h2 class="section-title">Quick facts</h2>
+        <ion-list class="info-list">
+          <ion-item>
+            <ion-icon class="icon-badge gold" slot="start" name="location-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>State</h3>
+              <p>Perak</p>
+            </ion-label>
+          </ion-item>
+          <ion-item>
+            <ion-icon class="icon-badge gold" slot="start" name="flag-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Known as</h3>
+              <p>Bandar Diraja (Royal Town)</p>
+            </ion-label>
+          </ion-item>
+          <ion-item>
+            <ion-icon class="icon-badge gold" slot="start" name="water-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Rivers</h3>
+              <p>Perak River and Kangsar River</p>
+            </ion-label>
+          </ion-item>
+          <ion-item lines="none">
+            <ion-icon class="icon-badge gold" slot="start" name="sparkles-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Famous for</h3>
+              <p>Ubudiah Mosque, labu sayong, Laksa Kuale</p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+        <p class="source-note">Information sources are listed on the Plan Your Visit screen.</p>
+      </div>
+    </ion-content>
+
+    <!-- BOTTOM TAB BAR (current page: icon + label + highlight) -->
+    <ion-footer>
+      <ion-tab-bar>
+        <ion-tab-button href="index.html" class="current" aria-current="page">
+          <ion-icon name="home-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Home</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="places.html">
+          <ion-icon name="map-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Places</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="food.html">
+          <ion-icon name="restaurant-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Food</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="visit.html">
+          <ion-icon name="compass-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Visit</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="form.html">
+          <ion-icon name="create-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Form</ion-label>
+        </ion-tab-button>
+      </ion-tab-bar>
+    </ion-footer>
+
+  </ion-app>
+</body>
+</html>

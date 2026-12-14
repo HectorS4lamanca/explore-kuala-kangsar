@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Visitor Interest Form - Explore Kuala Kangsar</title>
+
+  <!-- Ionic library loaded LOCALLY (no CDN) -->
+  <link rel="stylesheet" href="vendor/ionic/css/ionic.bundle.css">
+  <script type="module" src="vendor/ionic/dist/ionic/ionic.esm.js"></script>
+
+  <!-- My own CSS (kept separate from the Ionic library) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <ion-app>
+
+    <!-- HEADER -->
+    <ion-header>
+      <ion-toolbar>
+        <ion-buttons slot="start">
+          <ion-button class="back-btn" href="index.html">
+            <ion-icon slot="start" name="chevron-back"></ion-icon>
+            Home
+          </ion-button>
+        </ion-buttons>
+        <ion-title>Visitor Interest</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <!-- CONTENT -->
+    <ion-content class="ion-padding">
+      <div class="page">
+        <span class="kicker">Visitor Interest Form</span>
+        <h1 class="page-title">Tell us what interests you</h1>
+        <p class="page-lead">It takes about a minute. This is a prototype form: your details are not sent or stored, so please do not enter real personal information when testing.</p>
+
+        <!-- HTML form built with Ionic controls -->
+        <form action="thanks.html" method="get">
+
+          <h2 class="step-title"><span class="step-number">1</span>Your details</h2>
+          <p class="required-note">Fields marked (required) must be filled in.</p>
+          <div class="form-card">
+            <!-- Control type 1: text input -->
+            <ion-input class="field" fill="outline" label="Full name (required)"
+                       label-placement="stacked" type="text" name="fullname"
+                       placeholder="e.g. Ali bin Abu" required></ion-input>
+
+            <!-- Control type 2: email input -->
+            <ion-input class="field" fill="outline" label="Email address (required)"
+                       label-placement="stacked" type="email" name="email"
+                       placeholder="name@example.com"
+                       helper-text="Use the format name@example.com" required></ion-input>
+
+            <!-- Control type 3: date input -->
+            <ion-input class="field" fill="outline" label="Planned visit date"
+                       label-placement="stacked" type="date" name="visitdate"
+                       helper-text="Optional"></ion-input>
+
+            <!-- Control type 4: dropdown / select -->
+            <ion-select class="field" fill="outline" label="Group size"
+                        label-placement="stacked" name="groupsize"
+                        placeholder="Choose one">
+              <ion-select-option value="1">Just me</ion-select-option>
+              <ion-select-option value="2-4">2 to 4 people</ion-select-option>
+              <ion-select-option value="5-10">5 to 10 people</ion-select-option>
+              <ion-select-option value="10+">More than 10 people</ion-select-option>
+            </ion-select>
+          </div>
+
+          <h2 class="step-title"><span class="step-number">2</span>Type of visit</h2>
+          <p class="required-note">Choose one.</p>
+          <!-- Control type 5: radio buttons -->
+          <ion-list class="info-list">
+            <ion-radio-group name="visitortype" value="day">
+              <ion-item>
+                <ion-radio value="day" justify="space-between">Day trip</ion-radio>
+              </ion-item>
+              <ion-item>
+                <ion-radio value="weekend" justify="space-between">Weekend stay</ion-radio>
+              </ion-item>
+              <ion-item lines="none">
+                <ion-radio value="study" justify="space-between">School or study trip</ion-radio>
+              </ion-item>
+            </ion-radio-group>
+          </ion-list>
+
+          <h2 class="step-title"><span class="step-number">3</span>Your interests</h2>
+          <p class="required-note">Choose as many as you like.</p>
+          <!-- Control type 6: checkboxes -->
+          <ion-list class="info-list">
+            <ion-item>
+              <ion-checkbox name="interest" value="royal" justify="space-between">Royal palaces and mosque</ion-checkbox>
+            </ion-item>
+            <ion-item>
+              <ion-checkbox name="interest" value="food" justify="space-between">Local food</ion-checkbox>
+            </ion-item>
+            <ion-item>
+              <ion-checkbox name="interest" value="craft" justify="space-between">Labu sayong craft</ion-checkbox>
+            </ion-item>
+            <ion-item lines="none">
+              <ion-checkbox name="interest" value="history" justify="space-between">Colonial history</ion-checkbox>
+            </ion-item>
+          </ion-list>
+
+          <h2 class="step-title"><span class="step-number">4</span>Anything else?</h2>
+          <div class="form-card">
+            <!-- Control type 7: textarea -->
+            <ion-textarea class="field" fill="outline" label="Message or questions"
+                          label-placement="stacked" name="message" rows="4"
+                          placeholder="Tell us what you would like to see"
+                          helper-text="Optional"></ion-textarea>
+          </div>
+
+          <!-- Primary action filled; secondary outlined and further away -->
+          <div class="form-buttons">
+            <ion-button class="cta" expand="block" type="submit">Submit interest
+              <ion-icon slot="end" name="checkmark-circle"></ion-icon>
+            </ion-button>
+            <ion-button class="cta secondary" expand="block" fill="outline" color="medium" type="reset">Clear form</ion-button>
+          </div>
+        </form>
+      </div>
+    </ion-content>
+
+    <!-- BOTTOM TAB BAR (current page: icon + label + highlight) -->
+    <ion-footer>
+      <ion-tab-bar>
+        <ion-tab-button href="index.html">
+          <ion-icon name="home-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Home</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="places.html">
+          <ion-icon name="map-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Places</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="food.html">
+          <ion-icon name="restaurant-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Food</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="visit.html">
+          <ion-icon name="compass-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Visit</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="form.html" class="current" aria-current="page">
+          <ion-icon name="create-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Form</ion-label>
+        </ion-tab-button>
+      </ion-tab-bar>
+    </ion-footer>
+
+  </ion-app>
+</body>
+</html>

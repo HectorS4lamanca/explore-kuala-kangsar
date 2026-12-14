@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Food and Heritage - Explore Kuala Kangsar</title>
+
+  <!-- Ionic library loaded LOCALLY (no CDN) -->
+  <link rel="stylesheet" href="vendor/ionic/css/ionic.bundle.css">
+  <script type="module" src="vendor/ionic/dist/ionic/ionic.esm.js"></script>
+
+  <!-- My own CSS (kept separate from the Ionic library) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <ion-app>
+
+    <!-- HEADER -->
+    <ion-header>
+      <ion-toolbar>
+        <ion-buttons slot="start">
+          <ion-button class="back-btn" href="index.html">
+            <ion-icon slot="start" name="chevron-back"></ion-icon>
+            Home
+          </ion-button>
+        </ion-buttons>
+        <ion-title>Food &amp; Heritage</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <!-- CONTENT -->
+    <ion-content class="ion-padding">
+      <div class="page">
+        <span class="kicker">Food and Heritage</span>
+        <h1 class="page-title">Taste the town, meet its traditions</h1>
+        <p class="page-lead">Local dishes, crafts and history that families have kept for generations.</p>
+
+        <h2 class="section-title">Local food</h2>
+        <ion-card class="place-card">
+          <img class="card-image" src="images/laksa-kuale.jpg"
+               alt="A bowl of Laksa Kuale with rice noodles in a clear spicy broth">
+          <ion-card-header>
+            <ion-card-subtitle>Signature dish</ion-card-subtitle>
+            <ion-card-title>Laksa Kuale</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            "Kuale" is how locals say Kuala Kangsar. Some well-known stalls
+            serve a lighter, clearer laksa broth with thick rice noodles,
+            shredded vegetables and chillies, which is different from the thick
+            asam laksa many visitors expect. Laksa is so loved here that the
+            town has held laksa festivals with dozens of sellers.
+          </ion-card-content>
+        </ion-card>
+        <ion-card class="place-card">
+          <img class="card-image" src="images/cendol.jpg"
+               alt="A glass of cendol with shaved ice, green jelly and palm sugar">
+          <ion-card-header>
+            <ion-card-subtitle>Dessert</ion-card-subtitle>
+            <ion-card-title>Cendol</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            Shaved ice with green rice-flour jelly, coconut milk and gula
+            melaka. In Kuala Kangsar it is commonly sold side by side with
+            laksa, the perfect cool finish on a hot afternoon.
+          </ion-card-content>
+        </ion-card>
+        <ion-card class="place-card">
+          <img class="card-image" src="images/gulai-tempoyak.jpg"
+               alt="Fish cooked in a yellow tempoyak curry">
+          <ion-card-header>
+            <ion-card-subtitle>Kampung cooking</ion-card-subtitle>
+            <ion-card-title>Gulai Ikan Tempoyak</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            River fish such as patin cooked in a creamy curry made with tempoyak
+            (fermented durian). It is a classic of traditional Perak Malay
+            kampung meals.
+          </ion-card-content>
+        </ion-card>
+        <h2 class="section-title">Food guide</h2>
+        <div class="table-card">
+          <table class="info-table">
+            <caption>Local dishes and where to find them</caption>
+            <thead>
+              <tr>
+                <th scope="col">Dish</th>
+                <th scope="col">What it is</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Laksa Kuale<span class="cell-sub">Noodles</span></th>
+                <td>Rice noodles in a light spicy broth<span class="cell-sub">Where: laksa stalls around town</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Cendol<span class="cell-sub">Dessert</span></th>
+                <td>Shaved ice, green jelly, coconut milk and palm sugar<span class="cell-sub">Where: usually at laksa stalls</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Gulai Ikan Tempoyak<span class="cell-sub">Curry</span></th>
+                <td>River fish in fermented durian curry<span class="cell-sub">Where: Malay restaurants</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Ikan Pekasam Goreng<span class="cell-sub">Side dish</span></th>
+                <td>Fermented freshwater fish fried with chillies<span class="cell-sub">Where: kampung restaurants</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Gulai Lemak Labu<span class="cell-sub">Vegetable curry</span></th>
+                <td>Pumpkin in a rich coconut gravy<span class="cell-sub">Where: nasi campur stalls</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="section-title">Crafts and heritage</h2>
+        <ion-card class="place-card">
+          <img class="card-image" src="images/labu-sayong.jpg"
+               alt="Black gourd-shaped labu sayong clay water jugs">
+          <ion-card-header>
+            <ion-card-subtitle>Traditional craft</ion-card-subtitle>
+            <ion-card-title>Labu Sayong</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            A black, gourd-shaped clay water jug made mainly in Kampung Sayong,
+            across the Perak River. It is traditionally believed to keep
+            drinking water cool. Giant labu sayong replicas stand in the
+            riverside park as a symbol of the town.
+          </ion-card-content>
+        </ion-card>
+        <ion-card class="place-card">
+          <img class="card-image" src="images/malay-college.jpg"
+               alt="The main building of Malay College Kuala Kangsar">
+          <ion-card-header>
+            <ion-card-subtitle>Education heritage &middot; 1905</ion-card-subtitle>
+            <ion-card-title>Malay College Kuala Kangsar</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            Founded in 1905, MCKK is one of the oldest boarding schools in
+            Malaysia and is sometimes called the "Eton of the East". Many
+            notable Malaysians studied here.
+          </ion-card-content>
+        </ion-card>
+        <h2 class="section-title">Heritage highlights</h2>
+        <ion-list class="info-list">
+          <ion-item>
+            <ion-icon class="icon-badge gold" slot="start" name="flag-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Royal seat since the 18th century</h3>
+              <p>Home of the Sultan of Perak and the official royal palace, Istana Iskandariah.</p>
+            </ion-label>
+          </ion-item>
+          <ion-item>
+            <ion-icon class="icon-badge gold" slot="start" name="people-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>First Durbar, 1897</h3>
+              <p>The first conference of rulers of the Federated Malay States met here.</p>
+            </ion-label>
+          </ion-item>
+          <ion-item>
+            <ion-icon class="icon-badge gold" slot="start" name="leaf-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Rubber history, 1877</h3>
+              <p>One of the oldest rubber trees in the country still stands in town.</p>
+            </ion-label>
+          </ion-item>
+          <ion-item lines="none">
+            <ion-icon class="icon-badge gold" slot="start" name="sparkles-outline" aria-hidden="true"></ion-icon>
+            <ion-label class="ion-text-wrap">
+              <h3>Labu sayong pottery</h3>
+              <p>A craft still made by hand in Kampung Sayong.</p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+        <ion-button class="cta next-step" expand="block" href="visit.html">Next: Plan Your Visit
+          <ion-icon slot="end" name="chevron-forward"></ion-icon>
+        </ion-button>
+      </div>
+    </ion-content>
+
+    <!-- BOTTOM TAB BAR (current page: icon + label + highlight) -->
+    <ion-footer>
+      <ion-tab-bar>
+        <ion-tab-button href="index.html">
+          <ion-icon name="home-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Home</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="places.html">
+          <ion-icon name="map-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Places</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="food.html" class="current" aria-current="page">
+          <ion-icon name="restaurant-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Food</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="visit.html">
+          <ion-icon name="compass-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Visit</ion-label>
+        </ion-tab-button>
+        <ion-tab-button href="form.html">
+          <ion-icon name="create-outline" aria-hidden="true"></ion-icon>
+          <ion-label>Form</ion-label>
+        </ion-tab-button>
+      </ion-tab-bar>
+    </ion-footer>
+
+  </ion-app>
+</body>
+</html>

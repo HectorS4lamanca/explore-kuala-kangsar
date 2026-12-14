@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thank You - Explore Kuala Kangsar</title>
+
+  <!-- Ionic library loaded LOCALLY (no CDN) -->
+  <link rel="stylesheet" href="vendor/ionic/css/ionic.bundle.css">
+  <script type="module" src="vendor/ionic/dist/ionic/ionic.esm.js"></script>
+
+  <!-- My own CSS (kept separate from the Ionic library) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <ion-app>
+
+    <!-- HEADER -->
+    <ion-header>
+      <ion-toolbar>
+        <ion-buttons slot="start">
+          <ion-button class="back-btn" href="form.html">
+            <ion-icon slot="start" name="chevron-back"></ion-icon>
+            Back
+          </ion-button>
+        </ion-buttons>
+        <ion-title>Thank You</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <!-- CONTENT -->
+    <ion-content class="ion-padding">
+      <div class="page">
+        <div class="thanks-box">
+          <ion-icon name="checkmark-circle" aria-hidden="true"></ion-icon>
+          <h1>Terima kasih!</h1>
+          <p>Thank you for your interest in visiting Kuala Kangsar.
+             This prototype does not send or store your details.</p>
+        </div>
+        <ion-button class="cta" expand="block" href="index.html">Back to Home</ion-button>
+        <ion-button class="cta" expand="block" fill="outline" href="places.html">Browse places again</ion-button>
+      </div>
+    </ion-content>
+
+  </ion-app>
+</body>
+</html>

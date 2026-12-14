@@ -1,0 +1,12 @@
+{
+  "name": "explore-kuala-kangsar",
+  "version": "1.0.0",
+  "description": "STTGK3013 Assignment 1 - Explore My Hometown (Kuala Kangsar)",
+  "scripts": {
+    "monaca:preview": "npm run dev",
+    "dev": "browser-sync start -s www/ --watch --port 8080 --ui-port 8081"
+  },
+  "devDependencies": {
+    "browser-sync": "^2.29.3"
+  }
+}
